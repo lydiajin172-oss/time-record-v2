@@ -1,0 +1,5 @@
+{
+  "name": "Time Record",
+  "description": "一个受Excel色块管理法启发的时间记录工具。支持自定义分类、多层级色系管理、灵活时间间隔设置以及活动打分系统，旨在帮助用户深度洞察时间流向与产出价值。",
+  "requestFramePermissions": []
+}
